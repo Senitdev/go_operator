@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- moncrds_v2beta2_goapi.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

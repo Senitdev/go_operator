@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: "maconfig-gooperator"
+data:
+    APP_NAME: "go-backend du 02/11"
+    APP_ENV: "formation"
+    PORT: "8086"
+    APP_VERSION: "1.12"
+    APP_AUTHOR: "SenIT"
