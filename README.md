@@ -8,7 +8,7 @@ Un opérateur Kubernetes natif, hautement résilient, écrit en **Go** à l'aide
 
 ---
 
-## 🚀 Fonctionnalités Clés & Architecture (LinkedIn Highlights)
+## 🚀 Fonctionnalités Clés & Architecture (LinkedIn Highlights )
 
 Ce contrôleur implémente les patterns de conception les plus robustes de l'ingénierie logicielle Cloud Native :
 
